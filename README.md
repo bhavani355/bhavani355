@@ -8,7 +8,7 @@
 <h1 align="center">Hey there, I'm Samala Bhavani 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=DA579A&center=true&vCenter=true&width=540&height=42&lines=Computer+Science+%26+Engineering;Full-stack+development;Machine+learning+for+anomaly+detection;Workflow+automation" alt="Computer Science and Engineering • Full-stack development • Machine learning • Workflow automation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1400&color=DA579A&center=true&vCenter=true&width=540&height=42&lines=Computer+Science+%26+Engineering;Full-stack+development;Machine+learning+for+anomaly+detection;Artificial+Intelligence" alt="Computer Science and Engineering • Full-stack development • Machine learning • Artificial Intelligence">
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
   <a href="mailto:bhavanisamala2@gmail.com"><img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=302439" alt="Email Samala Bhavani"></a>
 </p>
 
-<p align="center"><strong>Hyderabad, India</strong> &nbsp; · &nbsp; Open to internships and graduate software engineering roles</p>
+<p align="center"><strong>Hyderabad, India</strong> &nbsp; · &nbsp; Open to internships and software engineering roles</p>
 
 <table align="center" width="100%">
   <tr>
