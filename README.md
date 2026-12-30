@@ -21,10 +21,21 @@
 <table align="center" width="100%">
   <tr>
     <td width="65%" valign="middle" align="center">
-      <h3>🌷 About me</h3>
-      <p>I study Computer Science and Engineering at <strong>Mahatma Gandhi Institute of Technology</strong> in Hyderabad.</p>
-      <p>I like building tools that make everyday decisions easier. <strong>Twiggy Genie</strong> helps people choose food that fits their diet and budget. <strong>API Pulse</strong> helps developers see when an API goes down and how long it takes to recover.</p>
-      <p>Outside of coding, I play badminton and make art with the MGIT Art Club.</p>
+
+      <h3>🌷 About Me</h3>
+
+      <p>I'm a <strong>Computer Science and Engineering</strong> At Mahatma Gandhi Institute of Technology (MGIT), Hyderabad.</p>
+
+      <p>💻 Passionate about <strong>Software Development, Artificial Intelligence and Machine Learning.</strong></p>
+
+      <p>🚀 I enjoy building intelligent applications, developing and solving real-world problems through technology.</p>
+
+      <p>🌱 Currently strengthening my skills in Data Structures, Algorithms and Backend Development.</p>
+
+      <p>🎨 Beyond coding, I enjoy exploring my creativity through art and playing badminton.</p>
+
+      <p><i>✨ Curious to learn, passionate to build and determined to grow.</i></p>
+
     </td>
     <td width="35%" align="center" valign="middle">
       <img width="100%" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Developer working at a computer">
