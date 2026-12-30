@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  <strong>📍 Hyderabad, India</strong> &nbsp; · &nbsp; Open to internships and graduate software engineering roles
+  <strong>📍 Hyderabad, India</strong> &nbsp; · &nbsp; Open to internships and  software engineering roles
 </p>
 
 <!-- 🌷 ABOUT ME -->
