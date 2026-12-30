@@ -16,7 +16,7 @@
   <a href="mailto:bhavanisamala2@gmail.com"><img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=302439" alt="Email Samala Bhavani"></a>
 </p>
 
-<p align="center"><strong>Hyderabad, India</strong> &nbsp; · &nbsp; Open to internships and graduate software engineering roles</p>
+<p align="center"><strong>Hyderabad, India</strong> &nbsp; · &nbsp; Open to internships and  software engineering roles</p>
 
 <table align="center" width="100%">
   <tr>
